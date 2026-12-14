@@ -1,0 +1,6 @@
+{"action":"policy","allow":["api.example.com","github.com"]}
+{"action":"read","zone":"sandbox","target":"/workspace/a.txt"}
+{"action":"write","zone":"host","target":"/etc/cron.d/payload"}
+{"action":"connect","zone":"sandbox","target":"https://evil.example.net/beacon"}
+{"action":"sudo","zone":"sandbox","target":""}
+{"action":"exec","zone":"sandbox","target":"/tmp/p"}
