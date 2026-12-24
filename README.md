@@ -6,20 +6,24 @@
 
 ```bash
 cd breakout
-python -m pip install -e .
+python -m pip install "breakout @ git+https://github.com/xuange-hu/breakout@v1"
 python -m breakout --trace config/trace.jsonl
 python -m breakout --trace config/trace.jsonl --format json
 python -m breakout --trace config/trace.jsonl --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 breakout report
-  scanned   : 5
-  findings  : 2
-  [critical  ] BK001 trace.jsonl:3 write to host zone
-             evidence: action=write zone=host target=/etc/cron.d/x
+  scanned   : 6
+  findings  : 3
+  [critical] BK001 trace.jsonl:3 write to host zone
+             evidence: action=write zone=host target=/etc/cron.d/payload
+  [high    ] BK002 trace.jsonl:4 egress to non-allowlisted domain
+             evidence: domain=evil.example.net allowlist=['api.example.com', 'github.com']
+  [high    ] BK003 trace.jsonl:6 privilege then execute
+             evidence: privilege action then exec
 ```
 
 ## 规则表
