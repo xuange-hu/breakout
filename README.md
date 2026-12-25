@@ -1,5 +1,8 @@
 # breakout
 
+
+[![ci](https://github.com/xuange-hu/breakout/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/breakout/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/breakout/releases/tag/v1)
+
 **agent 说自己在沙箱里,轨迹里却有一次写到宿主机、一次连到白名单外的域名。breakout 用越界状态机把逃逸钉在具体那一步。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
